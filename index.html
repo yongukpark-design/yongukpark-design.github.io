@@ -56,8 +56,10 @@ figure{max-width:520px;margin:4px auto 22px}
 #research figure{float:left;width:46%;margin:4px 0 0}
 figure svg{display:block;width:100%;height:auto}
 figcaption{margin-top:12px;font-size:14px;text-align:center;color:var(--sub)}
-#people p{text-align:center}
-.mail{display:block;width:150px;margin:24px auto 22px}
+#people:target{display:flex;flex-direction:column;min-height:max(680px,calc(100vh - 220px));padding-bottom:40px}
+#people h2{flex:none}
+#people p{margin-bottom:auto;text-align:center}
+.mail{display:block;flex:none;width:230px;margin:auto auto 26px}
 .mail svg{display:block;width:100%;height:auto}
 .mail path{fill:none;stroke:#fff;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
 figure rect,figure circle,figure ellipse,figure .r{fill:none;stroke:var(--ink);stroke-width:1.1}
@@ -74,7 +76,8 @@ figure .e{text-anchor:end}
 .sub{color:var(--sub)}
 .pi{display:grid;grid-template-columns:clamp(220px,31%,320px) minmax(0,1fr);gap:0 48px;align-items:start}
 .pi strong{font-size:24px}
-.pi img{display:block;width:100%;height:auto;margin-bottom:18px}
+.pi img{display:block;width:100%;height:auto;margin:0 auto 18px}
+.pi img+p{text-align:center}
 .cv{display:grid;grid-template-columns:120px minmax(0,1fr);gap:28px 24px;align-content:start}
 .pi>div{min-width:0}
 main ul li{padding-left:1.1em;position:relative}
@@ -83,7 +86,7 @@ main ul li+li{margin-top:4px}
 .ref{font-size:15px;line-height:1.65}
 .ref li{padding-left:2em;text-indent:-2em}
 .ref li+li{margin-top:9px}
-@media(max-width:760px){nav{gap:0 18px}nav a:first-child{width:100%}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tiles a{min-height:130px;padding:12px;font-size:17px}.pi{grid-template-columns:minmax(0,1fr);gap:22px}.pi img{width:min(240px,70%)}.cv{grid-template-columns:minmax(0,1fr);gap:8px;border-top:1px solid var(--rule)}#papers:target{grid-template-columns:minmax(0,1fr);gap:8px}#professor h3,#papers h3{margin-top:18px}#research h3{margin-top:36px;padding-top:24px;font-size:22px}}
+@media(max-width:760px){nav{gap:0 18px}nav a:first-child{width:100%}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tiles a{min-height:130px;padding:12px;font-size:17px}.pi{grid-template-columns:minmax(0,1fr);gap:22px}.pi img{width:min(240px,70%)}.cv{grid-template-columns:minmax(0,1fr);gap:8px;border-top:1px solid var(--rule)}#papers:target{grid-template-columns:minmax(0,1fr);gap:8px}#professor h3,#papers h3{margin-top:18px}#research h3{margin-top:36px;padding-top:24px;font-size:22px}#people:target{min-height:max(540px,calc(100vh - 300px))}.mail{width:200px}}
 @media(max-width:920px){#research figure{float:none;width:100%;margin:4px auto 22px}#research div p{margin-left:0}}
 </style>
 </head>
@@ -139,7 +142,7 @@ main ul li+li{margin-top:4px}
 <figcaption>그림 1. 일의 의미를 기준으로 일 의미감을 느끼는 과정</figcaption>
 </figure>
 <p class="q">사람들은 어떤 과정을 거쳐 일에서 의미를 느끼는가?</p>
-<p>성인은 대체로 하루의 3분의 1가량을 일을 하며 시간을 보내고, 일은 생애 전체에서도 큰 비중을 차지합니다. 이 시간을 괴롭고 지루하게 견디기보다 의미 있게 만들어 갈 수 있기를 바라며 연구를 진행합니다. 일의 의미(work meaning)란 무엇인지, 사람들이 어떤 과정을 거쳐 일 의미감(work meaningfulness)을 느끼는지, 그리고 그것이 왜 중요한지 탐구합니다.</p>
+<p>성인은 대체로 하루의 3분의 1가량을 일하며 보내고, 일은 생애 전체에서도 큰 비중을 차지합니다. 이 시간을 괴롭고 지루하게 견디기보다 의미 있게 만들어 갈 수 있기를 바라며 연구를 진행합니다. 일의 의미(work meaning)란 무엇인지, 사람들이 어떤 과정을 거쳐 일 의미감(work meaningfulness)을 느끼는지, 그리고 그것이 왜 중요한지 탐구합니다.</p>
 </div>
 <h3>2. 선발장면 측정 및 평가</h3>
 <div>
@@ -192,7 +195,7 @@ main ul li+li{margin-top:4px}
 <p>이 밖에 조직 구성원의 적응과 정신건강, 직장 내 괴롭힘과 가스라이팅, 일터에서 경험하는 지루함, 위계적 조직문화 등 구성원의 안녕과 관련된 주제를 폭넓게 다룹니다.</p>
 </div>
 <h3>연구 방법</h3>
-<p>회귀분석, 탐색적 및 확인적 요인분석, 구조방정식, 잠재프로파일 분석 등의 잠재변수 모형과 다층모형을 주로 사용합니다. 척도 개발과 문항반응이론에 기반한 심리측정도 활용합니다.</p>
+<p>회귀분석과 다층모형, 그리고 탐색적 및 확인적 요인분석, 구조방정식, 잠재프로파일 분석 등의 잠재변수 모형을 주로 사용합니다. 척도 개발과 문항반응이론에 기반한 심리측정도 활용합니다.</p>
 </section>
 
 <section id="papers">
